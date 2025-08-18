@@ -86,7 +86,7 @@ Las razones son:
 ## 📂 Estructura del proyecto
 📁 AluraStore-Analysis
 ┣ 📄 README.md
-┣ 📊 colab1.ipynb
+┣ 📊 AluraStoreLatam.ipynb
 ┗ 📊 colab1.pdf (reporte en PDF)
 
 ## 👩‍💻 Autor
